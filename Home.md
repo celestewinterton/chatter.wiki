@@ -1,6 +1,6 @@
 ### Welcome to the Slack clone wiki!
 
-A web application inspired by <a href="https://slack.com/">slack.com</a> ... TBD
+A web application inspired by <a href="https://slack.com/">slack.com</a> ...TBD
 
 ### [Database](https://github.com/celestewinterton/slack/wiki/Database)
 Schema for the Slack clone database
