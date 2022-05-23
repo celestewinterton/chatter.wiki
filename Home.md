@@ -7,3 +7,6 @@ Schema for the Slack clone database
 
 ### [Feature List](https://github.com/celestewinterton/slack/wiki/Feature-List)
 List of features that are needed to meet the minimum viable product (MVP)
+
+### [User Stories](https://github.com/celestewinterton/slack/wiki/User-Stories)
+List of features that are needed to meet the minimum viable product (MVP)
