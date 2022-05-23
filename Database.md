@@ -2,4 +2,7 @@
 
 <img width="857" alt="schema" src="">
 
-<!-- https://app.quickdatabasediagrams.com/#/d/yaFrZA -->
+<!-- 
+Link to Database Schema:
+https://app.quickdatabasediagrams.com/#/d/E4VvDH 
+-->
