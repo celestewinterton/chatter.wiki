@@ -9,4 +9,4 @@ Schema for the Slack clone database
 List of features that are needed to meet the minimum viable product (MVP)
 
 ### [User Stories](https://github.com/celestewinterton/slack/wiki/User-Stories)
-List of features that are needed to meet the minimum viable product (MVP)
+TBD...
