@@ -1,3 +1,5 @@
+# Features
+
 ## Hosting on Heroku
 
 ## Splash page and user auth
@@ -33,7 +35,7 @@
 * How to start development environment
 * Showcase of current features that demonstrate technical abilities
 
-## Bonus Features
+# Bonus Features
 
 ## Search
 * Users will be able to search for existing channels and users
