@@ -35,12 +35,12 @@
 * How to start development environment
 * Showcase of current features that demonstrate technical abilities
 
-### Bonus
+## Bonus Features
 
 ## Search
 * Users will be able to search for existing channels and users
 * Search results for channels give the user the option to join the channel
 
-# #Notifications
+## Notifications
 * Users will receive notifications for new direct messages, group messages, or channel messages  
 
