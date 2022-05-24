@@ -5,18 +5,16 @@
 * Users can log in with a demo account 
 * Users can’t use certain features unless they are logged in
 
-<!--## User Home Page
-* Upon login, users will be redirected to their home page 
-* Users can view and edit their profile photo and information 
-* Messages will be displayed-->
+
 
 ## Live Chat
-* TBD
+* Users can create, read, edit and delete messages
+* Messages will be implemented with Socket.io
 
 ## Channels
-* Logged in users will be able to create new channels or delete channels that they own 
+* Logged in users will be able to create new channels and edit or delete channels that they own 
 * Logged in users will be able to subscribe to different channels
-* If a user is subscribed to a channel, they will be able to make and view posts
+* If a user is subscribed to a channel, they will be able to create delete and edit messages that they have created
 * All channels the user is subscribed to will be displayed on the main page for easy navigation
 * Users will be able to unsubscribe from channels that they are a part of 
 
@@ -26,7 +24,7 @@
 * Users will be able to edit and delete messages that they have created 
 
 ## Team/Multi-Person Messages
-* Users will be able to send and receive private messages groups of other users in real time
+* Users will be able to send and receive private messages to groups of other users in real time
 * Users will be able to edit and delete messages that they have created 
 
 ## README
