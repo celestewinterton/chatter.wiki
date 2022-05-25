@@ -56,12 +56,10 @@ Acceptance Criteria: When a user is on a particular channel page, all message po
 
 Acceptance Criteria: When hovering over messages that the user has posted, an `Edit` button will be visible that allows the user to change the message body as needed. 
 
-<!--
-### Delete Message Posts (IS THIS AN OPTION??? Slack doesn't let you delete... )
+### Delete Message Posts 
 * As an authorized user, I would like the option to delete a post I have created 
 
-Acceptance Criteria: TBD
--->
+Acceptance Criteria: When hovering over a message the user has created, a `delete` option will appear. Upon clicking delete, the user can confirm and the message will no longer appear in the channel. 
 
 ## Direct Messages and Group Messages
 
