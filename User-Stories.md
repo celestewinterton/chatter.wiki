@@ -61,7 +61,15 @@ Acceptance Criteria: TBD
 
 Acceptance Criteria: TBD
 
-##
+## Direct Messages and Group Messages
+
+### TBD
+
+Acceptance Criteria: TBD
+
+### TBD
+
+Acceptance Criteria: TBD
 
 ### TBD
 
