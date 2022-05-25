@@ -32,7 +32,7 @@ Acceptance Criteria: The main page will have channels listed in a side menu. Whe
 ### View Channels
 * As an authorized user, I would like to be able to view posts in a channel that I am subscribed to or find channels to join
 
-Acceptance Criteria: Channels the user is already subscribed to will appear in a navigation list. The user can click on one of these channels, and will be redirected to the channel page where they can see all posts in reverse chronological order. At the bottom of the navigation list, there will be a `Browse Channels` button that the user can use to show a page with all existing channels. The user will be able to join as they like. 
+Acceptance Criteria: Channels the user is already subscribed to will appear in a navigation list. The user can click on one of these channels, and will be redirected to the channel page. At the bottom of the navigation list, there will be a `Browse Channels` button that the user can use to show a page with all existing channels. The user will be able to join as they like. 
 
 ### Edit and Delete Channels
 * As an authorized user, I would like to be able edit and delete channels 
@@ -44,41 +44,43 @@ Acceptance Criteria: Once a user has navigated to a channel page, they can click
 ### Create Message Posts
 * As an authorized user, I would like the ability to create a new message in a channel in which I am a member 
 
-Acceptance Criteria: TBD
+Acceptance Criteria: On the channel page, the user will be able to post a message that will be visible to all channel members. The message will only post if there is a message body. 
 
 ### View Message Feed
 * As an authorized user, I would like to see all posts in a channel where I am a member 
 
-Acceptance Criteria: TBD
+Acceptance Criteria: When a user is on a particular channel page, all message posts will be displayed in reverse chronological order and the user will be able to scroll through to view all messages. 
 
 ### Edit Message Posts
 * As an authorized user, I would like the option to edit a post I have already made 
 
-Acceptance Criteria: TBD
+Acceptance Criteria: When hovering over messages that the user has posted, an `Edit` button will be visible that allows the user to change the message body as needed. 
 
-### Delete Message Posts
+<!--
+### Delete Message Posts (IS THIS AN OPTION??? Slack doesn't let you delete... )
 * As an authorized user, I would like the option to delete a post I have created 
 
 Acceptance Criteria: TBD
+-->
 
 ## Direct Messages and Group Messages
 
 ### Create Direct or Group Messages
-* TBD 
+* As an authorized user, I would like to be able to create a direct and private message to another user or group of users
 
-Acceptance Criteria: TBD
+Acceptance Criteria: On the navigation menu, there will be a section for direct messages where the user can click the `+` to start a new message thread with one or more users.
 
 ### View Direct or Group Message Threads
-* TBD 
+* As an authorized user, I'd like to see all message threads between myself and other users
 
-Acceptance Criteria: TBD
+Acceptance Criteria: Under the direct messages section on the navigation menu, a list of all message threads will be shown unless they are set to hidden (See below for more on this feature). When they click a message thread, they will see the full conversation history. 
 
 ### Edit Direct or Group Messages
-* TBD 
+* As an authorized user, I would like to be able to edit a message in direct message thread 
 
-Acceptance Criteria: TBD
+Acceptance Criteria: When on a message thread page, the user will have the option to edit messages that they have authored. When they hover over one of their messages, an `Edit` button will appear and allow the user to change their message body. 
 
 ### Hide Direct or Group Messages
-* TBD 
+* As an authorized user, I would like to be able to hide message threads that I no longer want to see on my main page 
 
-Acceptance Criteria: TBD
+Acceptance Criteria: On the main page, when hovering over the list of existing message threads, an `x` will appear that will allow the user to hide that conversation. If they start a new conversation with the same individuals from that hidden conversation, the message history will already be preserved and the thread will be shown on the main page again. 
