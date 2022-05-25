@@ -63,18 +63,22 @@ Acceptance Criteria: TBD
 
 ## Direct Messages and Group Messages
 
-### TBD
+### Create Direct or Group Messages
+* TBD 
 
 Acceptance Criteria: TBD
 
-### TBD
+### View Direct or Group Message Threads
+* TBD 
 
 Acceptance Criteria: TBD
 
-### TBD
+### Edit Direct or Group Messages
+* TBD 
 
 Acceptance Criteria: TBD
 
-### TBD
+### Hide Direct or Group Messages
+* TBD 
 
 Acceptance Criteria: TBD
