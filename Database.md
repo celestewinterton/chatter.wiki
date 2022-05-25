@@ -1,6 +1,6 @@
-### Slack Clone Database Schema
+## Slack Clone Database Schema
 
-<img width="857" alt="schema" src="https://user-images.githubusercontent.com/96894806/170147102-a728334b-dd68-4515-835c-a61917640aa9.png"> 
+<img width="857" alt="schema" src="https://user-images.githubusercontent.com/96894806/170176401-cbe097b1-a01a-46ec-bc7f-da504dce465e.png"> 
 
 <!-- 
 Link to Database Schema:
