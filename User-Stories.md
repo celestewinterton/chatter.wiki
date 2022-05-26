@@ -78,7 +78,12 @@ Acceptance Criteria: Under the direct messages section on the navigation menu, a
 
 Acceptance Criteria: When on a message thread page, the user will have the option to edit messages that they have authored. When they hover over one of their messages, an `Edit` button will appear and allow the user to change their message body. 
 
-### Hide Direct or Group Messages
-* As an authorized user, I would like to be able to hide message threads that I no longer want to see on my main page 
+### Edit Direct or Group Message Users
+* As an authorized user who created a group, I would like to be able to edit the users currently in that group message
+
+Acceptance Criteria: When on a message thread page, the user will have the option to edit group members of groups they have created. This option will be displayed near the group link
+
+### Delete Direct or Group Messages
+* As an authorized user who created a group, I would like to be able to delete message threads that I no longer want to use.
 
 Acceptance Criteria: On the main page, when hovering over the list of existing message threads, an `x` will appear that will allow the user to hide that conversation. If they start a new conversation with the same individuals from that hidden conversation, the message history will already be preserved and the thread will be shown on the main page again. 
